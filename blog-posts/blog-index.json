@@ -1569,8 +1569,8 @@
     {
       "slug": "colorado-exterior-paint-climate-fort-collins",
       "title": "How Colorado's Climate Damages Exterior Paint (UV, Freeze-Thaw, and Snow)",
-      "status": "scheduled",
-      "publishDate": null,
+      "status": "published",
+      "publishDate": "2026-12-01T14:00:52.867Z",
       "scheduledDate": "2026-12-01T14:00:00.000Z",
       "excerpt": "Colorado's 300 sun days, 26+ freeze-thaw cycles, and heavy snowfall destroy exterior paint faster than most homeowners realize. Here's why.",
       "featuredImage": "blog-posts/images/colorado-exterior-paint-climate-fort-collins.jpg",
@@ -1591,7 +1591,7 @@
       "sheetId": "1vbAvFozBVBuLll38MuHoDJE9fA1iaJYoON1Xz08J4p0",
       "sheetGid": "1429273512",
       "createdAt": "2026-05-19T20:56:34.896Z",
-      "updatedAt": "2026-05-26T20:31:08.455Z",
+      "updatedAt": "2026-12-01T14:00:52.867Z",
       "gbpGenerated": true
     },
     {

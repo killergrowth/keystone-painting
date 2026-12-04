@@ -1,8 +1,8 @@
 ---
 slug: exterior-painting-fort-collins-co
 title: 'Exterior Painting in Fort Collins and the Front Range: What''s Different'
-status: scheduled
-publishDate: null
+status: published
+publishDate: '2026-12-04T14:00:28.753Z'
 scheduledDate: '2026-12-04T14:00:00.000Z'
 excerpt: >-
   Fort Collins homes face unique painting challenges — altitude, HOAs, and

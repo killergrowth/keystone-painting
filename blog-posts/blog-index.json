@@ -1597,8 +1597,8 @@
     {
       "slug": "exterior-painting-fort-collins-co",
       "title": "Exterior Painting in Fort Collins and the Front Range: What's Different",
-      "status": "scheduled",
-      "publishDate": null,
+      "status": "published",
+      "publishDate": "2026-12-04T14:00:28.753Z",
       "scheduledDate": "2026-12-04T14:00:00.000Z",
       "excerpt": "Fort Collins homes face unique painting challenges â€” altitude, HOAs, and Colorado's climate all factor in. Here's what local homeowners need to know.",
       "featuredImage": "blog-posts/images/exterior-painting-fort-collins-co.jpg",
@@ -1619,7 +1619,7 @@
       "sheetId": "1vbAvFozBVBuLll38MuHoDJE9fA1iaJYoON1Xz08J4p0",
       "sheetGid": "1429273512",
       "createdAt": "2026-05-19T20:57:13.241Z",
-      "updatedAt": "2026-07-27T16:06:32.707Z",
+      "updatedAt": "2026-12-04T14:00:28.753Z",
       "gbpGenerated": true
     },
     {
